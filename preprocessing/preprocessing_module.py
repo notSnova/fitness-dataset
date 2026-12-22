@@ -7,7 +7,7 @@ def load_data(path: str) -> pd.DataFrame:
     return df
 
 def inspect_data(df: pd.DataFrame) -> None:
-    """Show datatypes, missing values, and summary stats."""
+    """Show datatypes, missing values, and categorical value counts."""
     print("---Datatypes---")
     print(df.dtypes)
     print("\n---Missing values---")
