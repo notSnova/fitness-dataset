@@ -12,8 +12,6 @@ def inspect_data(df: pd.DataFrame) -> None:
     print(df.dtypes)
     print("\n---Missing values---")
     print(df.isna().sum())
-    # print("\n---Summary stats---")
-    # print(df.describe().T)
     print("\n---Categorical value counts---")
     for col in df.select_dtypes(include="object").columns:
         print(col, df[col].value_counts().to_dict())
