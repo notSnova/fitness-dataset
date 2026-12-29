@@ -4,7 +4,7 @@
 - Total data: 2000
 
 ## Group Members (Lab B03)
-- Danial Zulhakim Bin Norazman
-- Adam Syabil Bin Sairuddin
-- Hazeem Hakim Bin Hamidun
-- Nurul Adlina Binti Kamruzaman
+- Danial Zulhakim Bin Norazman - 52213224022
+- Adam Syabil Bin Sairuddin - 52215251624
+- Hazeem Hakim Bin Hamidun - 52223124462
+- Nurul Adlina Binti Kamruzaman - 52213224249
